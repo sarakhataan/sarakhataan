@@ -1,12 +1,15 @@
-## Hi there 👋
+## Hi there! 👀
+
+- I’m Sara, a computer engineering student
+- I design and build whatever I can imagine, if an idea pops in my head I'll do it :)
 
 <!--
 **sarakhataan/sarakhataan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
+- 🔭 I’m Sara, a computer engineering student
+- 🌱 I design and build whatever I can imagine
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
