@@ -1,4 +1,4 @@
-## Hi there! 👀
+## 💫 Hey there! 
 
 - I’m Sara, a computer engineering student
 - I design and build whatever I can imagine, if an idea pops in my head I'll do it :)
